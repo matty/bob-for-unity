@@ -1,0 +1,24 @@
+{
+  "name": "com.anthropic.bob-for-unity",
+  "version": "1.0.0",
+  "displayName": "Bob for Unity",
+  "description": "Integrate Bob AI into Unity Editor with Chat and Agentic modes for full project control. Search, create, modify assets, scripts, scenes, and GameObjects using natural language.",
+  "unity": "2022.3",
+  "keywords": [
+    "ai",
+    "bob",
+    "anthropic",
+    "assistant",
+    "agent",
+    "chat",
+    "editor",
+    "tools"
+  ],
+  "author": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "category": "Editor",
+  "type": "tool",
+  "dependencies": {}
+}
